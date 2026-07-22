@@ -1,4 +1,4 @@
-# Raspberry Pi Plugin for 360 Minitoring
+# Raspberry Pi Plugin for 360 Monitoring
 
 This plugin adds Raspberry Pi monitoring for 360 Monitoring: 360monitoring.com
 
